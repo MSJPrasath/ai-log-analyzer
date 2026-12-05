@@ -1,0 +1,13 @@
+2026-12-05 09:00:01 INFO Application service started
+2026-12-05 09:01:12 INFO Connected to database successfully
+2026-12-05 09:02:44 WARNING Response time is slow: 2400ms
+2026-12-05 09:03:10 ERROR Connection refused to server 10.0.0.5:443
+2026-12-05 09:03:11 ERROR Retry failed after timeout
+2026-12-05 09:04:25 INFO Retrying connection
+2026-12-05 09:05:02 ERROR Authentication failed for service account
+2026-12-05 09:06:30 WARNING Disk storage usage above threshold
+2026-12-05 09:07:00 ERROR No space left on device
+2026-12-05 09:08:12 DEBUG Starting health check
+2026-12-05 09:09:45 INFO Health check completed successfully
+2026-12-05 09:10:01 ERROR Database connection pool has too many connections
+2026-12-05 09:11:20 WARNING Service retrying after timeout
